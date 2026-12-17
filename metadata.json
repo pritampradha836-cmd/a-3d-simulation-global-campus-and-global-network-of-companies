@@ -1,0 +1,6 @@
+{
+  "name": "Meridian Global",
+  "description": "Real-time 3D global market performance, corporate campus activity, and supply chain route intelligence powered by live public financial, aviation, marine, and meteorological feeds.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
